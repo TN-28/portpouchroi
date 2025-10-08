@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F9F9F9; /* Neutral soft white */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #FFFFFF; /* Pure white for clean medical aesthetic */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #005566; /* CathCare primary blue */
+    text-align: center;
+}
+
+h2, h3 {
+    color: #005566; /* Consistent branding */
+}
+
+p {
+    color: #333333; /* Dark gray for readable text */
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #333333;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #E6E6E6; /* Neutral light gray */
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #F9F9F9; /* Soft white input background */
+}
+
+input:focus {
+    border-color: #00A3B3; /* CathCare secondary blue for focus */
+    outline: none;
+}
+
+button {
+    padding: 12px;
+    background-color: #005566; /* CathCare blue */
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #003D4A; /* Darker CathCare blue for hover */
+}
+
+#results {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #F9F9F9; /* Neutral soft white */
+    border: 1px solid #E6E6E6; /* Light gray border */
+    border-radius: 4px;
+}
+
+#results p {
+    margin: 8px 0;
+    color: #333333;
+}
+
+.pilot {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pilot form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+    input, button {
+        font-size: 14px;
+    }
+}

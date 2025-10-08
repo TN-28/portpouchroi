@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortPouch™ ROI Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PortPouch™ ROI Calculator</h1>
+        <p>Estimate savings from reducing peripheral IV failures in any healthcare setting with reusable PortPouch™.</p>
+        
+        <form id="roi-form">
+            <label>Your Facility’s Annual PIV Insertions:</label>
+            <input type="number" id="piv-insertions" value="10000" min="0" required>
+            
+            <label>Annual Patients Using PortPouch:</label>
+            <input type="number" id="patients" value="5000" min="0" required>
+            
+            <label>Baseline PIV Failure Rate (%):</label>
+            <input type="number" id="baseline-failure" value="40" step="0.1" min="0" max="100" required>
+            
+            <label>Post-PortPouch Failure Rate (%):</label>
+            <input type="number" id="post-failure" value="10" step="0.1" min="0" max="100" required>
+            
+            <label>Cost per Re-insertion ($):</label>
+            <input type="number" id="reinsertion-cost" value="35" step="0.01" min="0" required>
+            
+            <label>Extended Stay Percentage (%):</label>
+            <input type="number" id="extended-stay-pct" value="5" step="0.01" min="0" max="100" required>
+            
+            <label>Cost per Extended Stay Day ($):</label>
+            <input type="number" id="bed-day-cost" value="3500" min="0" required>
+            
+            <label>Infection Percentage (%):</label>
+            <input type="number" id="infection-pct" value="1" step="0.01" min="0" max="100" required>
+            
+            <label>Cost per Infection ($):</label>
+            <input type="number" id="infection-cost" value="10000" min="0" required>
+            
+            <label>PortPouch Cost per Unit ($):</label>
+            <input type="number" id="portpouch-cost" value="130" step="0.01" min="0" required>
+            
+            <button type="submit">Calculate ROI</button>
+        </form>
+        
+        <div id="results" style="display: none;">
+            <h2>ROI Results</h2>
+            <p><strong>Failures Avoided:</strong> <span id="failures-avoided"></span></p>
+            <p><strong>Re-insertion Savings:</strong> $<span id="reinsertion-savings"></span></p>
+            <p><strong>Extended Stay Savings:</strong> $<span id="extended-stay-savings"></span></p>
+            <p><strong>Infection Savings:</strong> $<span id="infection-savings"></span></p>
+            <p><strong>Total Gross Savings:</strong> $<span id="total-savings"></span></p>
+            <p><strong>Total PortPouch Cost:</strong> $<span id="total-cost"></span></p>
+            <p><strong>Net Annual ROI:</strong> $<span id="net-roi"></span></p>
+            <p><strong>Payback Period:</strong> <span id="payback-period"></span> months</p>
+            <canvas id="savings-chart" width="400" height="200"></canvas>
+        </div>
+        
+        <div class="pilot">
+            <h3>Ready to Test PortPouch™?</h3>
+            <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <button type="submit">Request a Pilot</button>
+            </form>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
